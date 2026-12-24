@@ -45,9 +45,8 @@ Proyecto integrador de **Machine Learning (CDIAG1002)** · Grupo **ERROR 404**
 * **Próximos pasos:** Probar Random Forest y Gradient Boosting en la Tarea 3 y realizar la evaluación final en el conjunto de prueba reservado (184 filas) en la Entrega 2.
 
 ## 4. Estructura del repositorio
-* `entrega_1.ipynb`: Notebook principal con limpieza, pipeline, modelos, comparación y figuras del pitch.
+* `Entrega1_ERROR_404.ipynb`: Notebook principal con limpieza, pipeline, modelos, comparación y figuras del pitch.
 * `datos/heart_statlog_cleveland_hungary_final.csv`: Dataset original.
-* `requirements.txt`: Dependencias de Python necesarias para ejecutar el notebook.
 
 ## 5. Cómo ejecutarlo
 
