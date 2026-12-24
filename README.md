@@ -47,7 +47,6 @@ Proyecto integrador de **Machine Learning (CDIAG1002)** · Grupo **ERROR 404**
 ## 4. Estructura del repositorio
 * `entrega_1.ipynb`: Notebook principal con limpieza, pipeline, modelos, comparación y figuras del pitch.
 * `datos/heart_statlog_cleveland_hungary_final.csv`: Dataset original.
-* `figuras/`: Gráficos exportados para el pitch (`pitch_1_objetivo.png`, `pitch_2_camino.png`, etc.).
 * `requirements.txt`: Dependencias de Python necesarias para ejecutar el notebook.
 
 ## 5. Cómo ejecutarlo
