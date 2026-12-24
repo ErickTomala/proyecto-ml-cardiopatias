@@ -51,14 +51,7 @@ Proyecto integrador de **Machine Learning (CDIAG1002)** · Grupo **ERROR 404**
 
 ## 5. Cómo ejecutarlo
 
-**Opción A — En Google Colab**
+**En Google Colab**
 1. Sube `entrega_1.ipynb` a Colab o ábrelo desde GitHub.
 2. Ejecuta las celdas en orden; si no encuentra la carpeta `datos/`, el notebook te pedirá subir `heart_statlog_cleveland_hungary_final.csv`.
 
-**Opción B — En local**
-```bash
-pip install -r requirements.txt
-jupyter notebook entrega_1.ipynb
-```
-
-*Nota: Las figuras y tablas incluidas en este repositorio corresponden únicamente al conjunto de validación cruzada; el conjunto de prueba se mantiene reservado para la Entrega 2.*
